@@ -29,8 +29,8 @@ Overall score: **5.2 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,879 · **Forks**: 1,663 · **Open issues**: 982 · **Contributors**: 257
+- **Stars**: 16,895 · **Forks**: 1,664 · **Open issues**: 986 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 63 · **Closed issues**: 792 · **Open issues**: 190 · **Commits**: 3951
+- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 65 · **Closed issues**: 792 · **Open issues**: 194 · **Commits**: 3951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 0 | 10 | 1 | 4 | 3 |
-| last60d | 2026-10-07 | 0 | 1 | 16 | 3 | 19 | 4 |
-| 90d | 2026-09-07 | 0 | 4 | 18 | 4 | 21 | 12 |
-| last180d | 2026-06-09 | 1 | 9 | 24 | 9 | 25 | 21 |
-| 360d | 2025-12-11 | 1 | 18 | 40 | 20 | 43 | 31 |
-| last720d | 2024-12-16 | 5 | 49 | 58 | 40 | 77 | 165 |
+| 30d | 2026-11-08 | 0 | 0 | 11 | 1 | 8 | 3 |
+| last60d | 2026-10-09 | 0 | 1 | 18 | 3 | 23 | 4 |
+| 90d | 2026-09-09 | 0 | 3 | 20 | 4 | 25 | 7 |
+| last180d | 2026-06-11 | 1 | 9 | 26 | 9 | 29 | 21 |
+| 360d | 2025-12-13 | 1 | 18 | 42 | 20 | 46 | 31 |
+| last720d | 2024-12-18 | 4 | 48 | 60 | 39 | 81 | 157 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for lynis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:53:12Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:41:25Z._
