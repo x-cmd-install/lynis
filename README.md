@@ -25,12 +25,12 @@ Total: **20,957** lines of code across **73** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.2 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,960 · **Forks**: 1,664 · **Open issues**: 987 · **Contributors**: 257
+- **Stars**: 16,968 · **Forks**: 1,666 · **Open issues**: 988 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 69 · **Closed issues**: 792 · **Open issues**: 195 · **Commits**: 3951
+- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 72 · **Closed issues**: 793 · **Open issues**: 195 · **Commits**: 3951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 14 | 0 | 5 | 3 |
-| last60d | 2026-10-21 | 0 | 1 | 21 | 2 | 22 | 4 |
-| 90d | 2026-09-21 | 0 | 1 | 22 | 4 | 24 | 4 |
-| last180d | 2026-06-23 | 1 | 8 | 28 | 7 | 29 | 20 |
-| 360d | 2025-12-25 | 1 | 18 | 45 | 20 | 46 | 31 |
-| last720d | 2024-12-30 | 4 | 48 | 64 | 39 | 82 | 155 |
+| 30d | 2026-11-21 | 0 | 0 | 17 | 1 | 5 | 0 |
+| last60d | 2026-10-22 | 0 | 1 | 24 | 3 | 21 | 4 |
+| 90d | 2026-09-22 | 0 | 1 | 25 | 5 | 24 | 4 |
+| last180d | 2026-06-24 | 1 | 8 | 31 | 8 | 29 | 19 |
+| 360d | 2025-12-26 | 1 | 18 | 48 | 21 | 46 | 30 |
+| last720d | 2024-12-31 | 4 | 48 | 67 | 40 | 82 | 155 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for lynis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:20:51Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:28Z._

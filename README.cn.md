@@ -25,12 +25,12 @@ x install lynis
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.2 / 10**
+总评分: **5 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
@@ -46,22 +46,22 @@ x install lynis
 
 ## 流行度
 
-- **Star**: 16,960 · **Fork**: 1,664 · **开放 issue**: 987 · **贡献者**: 257
+- **Star**: 16,968 · **Fork**: 1,666 · **开放 issue**: 988 · **贡献者**: 257
 
 ## 累计统计
 
-- **发布数**: 66 · **已合并 PR**: 623 · **开放 PR**: 69 · **已关闭 issue**: 792 · **开放 issue**: 195 · **提交数**: 3951
+- **发布数**: 66 · **已合并 PR**: 623 · **开放 PR**: 72 · **已关闭 issue**: 793 · **开放 issue**: 195 · **提交数**: 3951
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 14 | 0 | 5 | 3 |
-| last60d | 2026-10-21 | 0 | 1 | 21 | 2 | 22 | 4 |
-| 90d | 2026-09-21 | 0 | 1 | 22 | 4 | 24 | 4 |
-| last180d | 2026-06-23 | 1 | 8 | 28 | 7 | 29 | 20 |
-| 360d | 2025-12-25 | 1 | 18 | 45 | 20 | 46 | 31 |
-| last720d | 2024-12-30 | 4 | 48 | 64 | 39 | 82 | 155 |
+| 30d | 2026-11-21 | 0 | 0 | 17 | 1 | 5 | 0 |
+| last60d | 2026-10-22 | 0 | 1 | 24 | 3 | 21 | 4 |
+| 90d | 2026-09-22 | 0 | 1 | 25 | 5 | 24 | 4 |
+| last180d | 2026-06-24 | 1 | 8 | 31 | 8 | 29 | 19 |
+| 360d | 2025-12-26 | 1 | 18 | 48 | 21 | 46 | 30 |
+| last720d | 2024-12-31 | 4 | 48 | 67 | 40 | 82 | 155 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ lynis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:20:51Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T05:57:28Z._
