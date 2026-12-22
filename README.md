@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 16,968 · **Forks**: 1,666 · **Open issues**: 988 · **Contributors**: 257
+- **Stars**: 16,990 · **Forks**: 1,667 · **Open issues**: 989 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 72 · **Closed issues**: 793 · **Open issues**: 195 · **Commits**: 3951
+- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 73 · **Closed issues**: 793 · **Open issues**: 196 · **Commits**: 3951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 17 | 1 | 5 | 0 |
-| last60d | 2026-10-22 | 0 | 1 | 24 | 3 | 21 | 4 |
-| 90d | 2026-09-22 | 0 | 1 | 25 | 5 | 24 | 4 |
-| last180d | 2026-06-24 | 1 | 8 | 31 | 8 | 29 | 19 |
-| 360d | 2025-12-26 | 1 | 18 | 48 | 21 | 46 | 30 |
-| last720d | 2024-12-31 | 4 | 48 | 67 | 40 | 82 | 155 |
+| 30d | 2026-11-22 | 0 | 0 | 18 | 1 | 6 | 0 |
+| last60d | 2026-10-23 | 0 | 1 | 25 | 3 | 22 | 4 |
+| 90d | 2026-09-23 | 0 | 1 | 26 | 5 | 25 | 4 |
+| last180d | 2026-06-25 | 1 | 8 | 32 | 8 | 30 | 19 |
+| 360d | 2025-12-27 | 1 | 18 | 49 | 21 | 47 | 30 |
+| last720d | 2025-01-01 | 4 | 48 | 68 | 40 | 83 | 155 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for lynis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:57:28Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:40:02Z._
