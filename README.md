@@ -46,22 +46,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,019 · **Forks**: 1,670 · **Open issues**: 990 · **Contributors**: 257
+- **Stars**: 17,036 · **Forks**: 1,673 · **Open issues**: 990 · **Contributors**: 257
 
 ## Totals (cumulative)
 
-- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 73 · **Closed issues**: 793 · **Open issues**: 197 · **Commits**: 3951
+- **Releases**: 66 · **Merged PRs**: 623 · **Open PRs**: 74 · **Closed issues**: 793 · **Open issues**: 197 · **Commits**: 3951
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 17 | 1 | 7 | 0 |
-| last60d | 2026-10-25 | 0 | 1 | 24 | 3 | 12 | 4 |
-| 90d | 2026-09-25 | 0 | 1 | 26 | 5 | 26 | 4 |
-| last180d | 2026-06-27 | 0 | 8 | 32 | 8 | 31 | 19 |
-| 360d | 2025-12-29 | 1 | 18 | 49 | 21 | 48 | 30 |
-| last720d | 2025-01-03 | 4 | 48 | 68 | 40 | 84 | 155 |
+| 30d | 2026-11-26 | 0 | 0 | 17 | 1 | 7 | 0 |
+| last60d | 2026-10-27 | 0 | 1 | 25 | 3 | 12 | 4 |
+| 90d | 2026-09-27 | 0 | 1 | 27 | 5 | 26 | 4 |
+| last180d | 2026-06-29 | 0 | 8 | 33 | 8 | 31 | 19 |
+| 360d | 2025-12-31 | 1 | 17 | 50 | 21 | 47 | 30 |
+| last720d | 2025-01-05 | 4 | 48 | 69 | 39 | 83 | 153 |
+
+## Distribution status
+
+Reported by **91** distros on [repology.org](https://repology.org/project/lynis). **35** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.1.7` | ✅ latest |
+| Debian 14 | `3.1.7` | ✅ latest |
+| Debian 13 | `3.1.4` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.1.6` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.0.9` | ⚠️ outdated |
+| Arch | `3.1.7` | ✅ latest |
+| Homebrew | `3.1.7` | ✅ latest |
+| Fedora rawhide | `3.1.7` | ✅ latest |
+| Nix unstable | `3.1.7` | ✅ latest |
+| Void | `3.1.7` | ✅ latest |
+| Alpine edge | `3.1.7` | ✅ latest |
+| openSUSE Tumbleweed | `3.1.7` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +91,4 @@ Install metadata for lynis lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:26:44Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:17:05Z._
