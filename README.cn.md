@@ -46,7 +46,7 @@ x install lynis
 
 ## 流行度
 
-- **Star**: 17,036 · **Fork**: 1,673 · **开放 issue**: 990 · **贡献者**: 257
+- **Star**: 17,045 · **Fork**: 1,674 · **开放 issue**: 990 · **贡献者**: 257
 
 ## 累计统计
 
@@ -56,31 +56,12 @@ x install lynis
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 17 | 1 | 7 | 0 |
-| last60d | 2026-10-27 | 0 | 1 | 25 | 3 | 12 | 4 |
-| 90d | 2026-09-27 | 0 | 1 | 27 | 5 | 26 | 4 |
-| last180d | 2026-06-29 | 0 | 8 | 33 | 8 | 31 | 19 |
-| 360d | 2025-12-31 | 1 | 17 | 50 | 21 | 47 | 30 |
-| last720d | 2025-01-05 | 4 | 48 | 69 | 39 | 83 | 153 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/lynis) 上共有 **91** 个发行版报告此项目。**35** 个 ✅ 已是最新上游版本，**46** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `3.1.7` | ✅ latest |
-| Debian 14 | `3.1.7` | ✅ latest |
-| Debian 13 | `3.1.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.1.6` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.0.9` | ⚠️ outdated |
-| Arch | `3.1.7` | ✅ latest |
-| Homebrew | `3.1.7` | ✅ latest |
-| Fedora rawhide | `3.1.7` | ✅ latest |
-| Nix unstable | `3.1.7` | ✅ latest |
-| Void | `3.1.7` | ✅ latest |
-| Alpine edge | `3.1.7` | ✅ latest |
-| openSUSE Tumbleweed | `3.1.7` | ✅ latest |
+| 30d | 2026-11-27 | 0 | 0 | 17 | 1 | 7 | 0 |
+| last60d | 2026-10-28 | 0 | 1 | 25 | 3 | 12 | 4 |
+| 90d | 2026-09-28 | 0 | 1 | 27 | 5 | 26 | 4 |
+| last180d | 2026-06-30 | 0 | 8 | 33 | 8 | 31 | 19 |
+| 360d | 2026-01-01 | 1 | 17 | 50 | 21 | 46 | 30 |
+| last720d | 2025-01-06 | 4 | 48 | 69 | 39 | 83 | 153 |
 
 ## 改进这些数据
 
@@ -91,4 +72,4 @@ lynis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:17:06Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:03:36Z._
