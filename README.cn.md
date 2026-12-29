@@ -29,8 +29,8 @@ x install lynis
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
@@ -46,22 +46,22 @@ x install lynis
 
 ## 流行度
 
-- **Star**: 17,045 · **Fork**: 1,674 · **开放 issue**: 990 · **贡献者**: 257
+- **Star**: 17,064 · **Fork**: 1,674 · **开放 issue**: 992 · **贡献者**: 257
 
 ## 累计统计
 
-- **发布数**: 66 · **已合并 PR**: 623 · **开放 PR**: 74 · **已关闭 issue**: 793 · **开放 issue**: 197 · **提交数**: 3951
+- **发布数**: 66 · **已合并 PR**: 623 · **开放 PR**: 74 · **已关闭 issue**: 793 · **开放 issue**: 199 · **提交数**: 3951
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 17 | 1 | 7 | 0 |
-| last60d | 2026-10-28 | 0 | 1 | 25 | 3 | 12 | 4 |
-| 90d | 2026-09-28 | 0 | 1 | 27 | 5 | 26 | 4 |
-| last180d | 2026-06-30 | 0 | 8 | 33 | 8 | 31 | 19 |
-| 360d | 2026-01-01 | 1 | 17 | 50 | 21 | 46 | 30 |
-| last720d | 2025-01-06 | 4 | 48 | 69 | 39 | 83 | 153 |
+| 30d | 2026-11-29 | 0 | 0 | 17 | 1 | 9 | 0 |
+| last60d | 2026-10-30 | 0 | 1 | 24 | 2 | 14 | 3 |
+| 90d | 2026-09-30 | 0 | 1 | 27 | 5 | 28 | 4 |
+| last180d | 2026-07-02 | 0 | 8 | 33 | 8 | 32 | 19 |
+| 360d | 2026-01-03 | 1 | 17 | 50 | 20 | 47 | 30 |
+| last720d | 2025-01-08 | 4 | 48 | 69 | 39 | 85 | 153 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ lynis 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:03:36Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:26:53Z._
